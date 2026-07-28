@@ -1,0 +1,5 @@
+CREATE TABLE wallets (
+    id SERIAL PRIMARY KEY,
+    user_id INT UNIQUE NOT NULL,
+    balance DECIMAL(10, 2) DEFAULT 0.00
+);
